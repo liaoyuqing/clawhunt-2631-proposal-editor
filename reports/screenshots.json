@@ -1,0 +1,69 @@
+{
+  "base": "http://localhost:4673",
+  "browser": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "capturedAt": "2026-11-28T13:25:43.770Z",
+  "states": [
+    {
+      "key": "1-draft",
+      "file": "screenshots/1-draft.png",
+      "statusTag": "草稿生成中",
+      "unverified": "未核实条目 7 条",
+      "submitDisabled": true,
+      "rewriteDisabled": true,
+      "retryButtonVisible": false,
+      "failureChapterVisible": false,
+      "quotePlaceholderVisible": false,
+      "watermarkVisible": true
+    },
+    {
+      "key": "2-partial-failed",
+      "file": "screenshots/2-partial-failed.png",
+      "statusTag": "部分章节失败",
+      "unverified": "未核实条目 7 条",
+      "submitDisabled": true,
+      "rewriteDisabled": false,
+      "retryButtonVisible": true,
+      "failureChapterVisible": true,
+      "quotePlaceholderVisible": false,
+      "watermarkVisible": true
+    },
+    {
+      "key": "3-review-pending",
+      "file": "screenshots/3-review-pending.png",
+      "statusTag": "待复核",
+      "unverified": "未核实条目 7 条",
+      "submitDisabled": true,
+      "rewriteDisabled": false,
+      "retryButtonVisible": false,
+      "failureChapterVisible": false,
+      "quotePlaceholderVisible": false,
+      "watermarkVisible": true
+    },
+    {
+      "key": "4-approved",
+      "file": "screenshots/4-approved.png",
+      "statusTag": "复核已通过",
+      "unverified": "未核实条目 0 条",
+      "submitDisabled": true,
+      "rewriteDisabled": true,
+      "retryButtonVisible": false,
+      "failureChapterVisible": false,
+      "quotePlaceholderVisible": false,
+      "watermarkVisible": true
+    },
+    {
+      "key": "5-locked-chapter",
+      "file": "screenshots/5-locked-chapter.png",
+      "rewriteDisabledBeforeLock": false,
+      "rewriteDisabledAfterLock": true,
+      "lockedTagVisible": true
+    },
+    {
+      "key": "6-version-compare",
+      "file": "screenshots/6-version-compare.png",
+      "deleteSegments": 1,
+      "insertSegments": 6,
+      "statsText": "新增 40 字 删除 2 字 未变 65 字"
+    }
+  ]
+}

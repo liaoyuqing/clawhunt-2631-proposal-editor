@@ -1,0 +1,26 @@
+# 干净导出（git archive HEAD，不含 node_modules）复跑记录
+
+工作目录：delivery/work/2631/clean
+
+## 1) npm install
+$ npm install
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+[exit=0]
+
+## 2) npx tsc --noEmit
+$ npx tsc --noEmit
+[exit=0]
+
+## 3) npx vitest run
+ Test Files  5 passed (5)
+      Tests  23 passed (23)
+[exit=0]
+
+## 4) npx vite build
+computing gzip size...
+dist/index.html                   0.44 kB │ gzip:   0.34 kB
+dist/assets/index-pa43m5Pe.css  138.80 kB │ gzip:  15.87 kB
+dist/assets/index-B70-KaMO.js   420.07 kB │ gzip: 133.10 kB
+✓ built in 27.50s
+[exit=0]

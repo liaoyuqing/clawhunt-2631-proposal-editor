@@ -1,0 +1,34 @@
+$ npx vitest run
+
+ RUN  v3.2.7 E:/AI接单/Clawhunt-2/delivery/work/2631/repo
+
+ ✓ tests/richtext.test.ts > 富文本编辑器约束：只允许段落、列表、加粗 > 段落与列表可往返转换 4ms
+ ✓ tests/richtext.test.ts > 富文本编辑器约束：只允许段落、列表、加粗 > 加粗用 ** 标记往返 1ms
+ ✓ tests/richtext.test.ts > 富文本编辑器约束：只允许段落、列表、加粗 > 粘贴的表格与图片被剥离，只留文本（不允许插入表格与图片） 2ms
+ ✓ tests/richtext.test.ts > 富文本编辑器约束：只允许段落、列表、加粗 > script / style / iframe 等内容被清除 0ms
+ ✓ tests/diff.test.ts > 版本对比 · 字符级 diff（AC4） > 把改动识别为一段删除与一段新增，并保留共同前缀 4ms
+ ✓ tests/diff.test.ts > 版本对比 · 字符级 diff（AC4） > 统计的新增/删除字数与片段长度一致，且三段之和等于一次拼接能还原的字符数 1ms
+ ✓ tests/diff.test.ts > 版本对比 · 字符级 diff（AC4） > 左栏只标删除、右栏只标新增（供 UI 用不同底色渲染） 1ms
+ ✓ tests/diff.test.ts > 版本对比 · 字符级 diff（AC4） > 完全相同的两段文本只产生 equal 片段，新增与删除均为 0 1ms
+ ✓ tests/diff.test.ts > 版本对比 · 字符级 diff（AC4） > 空文本与有文本之间是纯新增或纯删除 0ms
+ ✓ tests/diff.test.ts > 版本对比 · 字符级 diff（AC4） > 比较章节块数组时按纯文本口径进行（列表带 - 前缀） 1ms
+ ✓ tests/version-compare.test.tsx > 版本对比组件（AC4 的界面层） > 左栏渲染删除片段、右栏渲染新增片段，并给出三段统计 80ms
+ ✓ tests/version-compare.test.tsx > 版本对比组件（AC4 的界面层） > 左栏完整保留旧文本、右栏完整保留新文本（含未改动的公共部分） 16ms
+ ✓ tests/locked-chapter.test.tsx > 已锁定章节的「按要求重写」按钮（AC2） > 派生口径：locked 的 AI 章节 canRewrite=false，未锁定章节为 true 2ms
+ ✓ tests/submit-review.test.tsx > 「提交复核」禁用与剩余未核实数量（AC3） > 派生口径：仍有未核实条目时 gate.enabled=false 且给出剩余数量 2ms
+ ✓ tests/submit-review.test.tsx > 「提交复核」禁用与剩余未核实数量（AC3） > 派生口径：必填人工章节为空时同样禁用，并点出章节名 1ms
+ ✓ tests/version-compare.test.tsx > 版本对比组件（AC4 的界面层） > 把右版本切到 v1 后左右一致，新增与删除都归零 157ms
+ ✓ tests/version-compare.test.tsx > 版本对比组件（AC4 的界面层） > 只有一个版本时给出提示而不是空白对比区 3ms
+ ✓ tests/submit-review.test.tsx > 「提交复核」禁用与剩余未核实数量（AC3） > 组件测试：待复核状态下按钮禁用，顶部与提示都显示剩余 7 条 170ms
+ ✓ tests/locked-chapter.test.tsx > 已锁定章节的「按要求重写」按钮（AC2） > 组件测试：锁定章节后「按要求重写」禁用，解锁后恢复可用 509ms
+ ✓ tests/locked-chapter.test.tsx > 已锁定章节的「按要求重写」按钮（AC2） > 组件测试：切换章节时禁用态跟随章节状态（第 3 章为程序章节，重写禁用） 109ms
+ ✓ tests/submit-review.test.tsx > 「提交复核」禁用与剩余未核实数量（AC3） > 组件测试：逐条勾选后剩余数量递减，全部核实后按钮解禁并可提交 1117ms
+ ✓ tests/submit-review.test.tsx > 「提交复核」禁用与剩余未核实数量（AC3） > 组件测试：删除表述同样会减少未核实条目 179ms
+ ✓ tests/submit-review.test.tsx > 「提交复核」禁用与剩余未核实数量（AC3） > 组件测试：部分失败状态下失败章节只统计自身未核实条目，不出现在总数里 1ms
+
+ Test Files  5 passed (5)
+      Tests  23 passed (23)
+   Start at  21:24:01
+   Duration  26.24s (transform 8.90s, setup 1.63s, collect 56.79s, tests 2.37s, environment 5.23s, prepare 996ms)
+
+[exit=0]
